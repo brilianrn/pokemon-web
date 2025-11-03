@@ -1,0 +1,6 @@
+@import "./tailwind.css";
+
+html,
+body {
+  @apply bg-white text-black font-regular;
+}
